@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Atividade DIO</title>
+</head>
+<body>
+    <h1>RESUMO SOBRE HTML - Introdução ao HTML</h1>
+    <hr>
+    <h2>Tópicos</h2>
+    <ul>
+        <li><a href="#estrutura">Estrutura Básica</a></li>
+        <li><a href="#tags">O que são as Tags</a></li>
+        <li><a href="#atributos">Atributos das Tags</a></li>
+        <li><a href="#texto">Textos</a></li>
+        <li><a href="#listas">Listas: <a href="#ordenadas">Ordenadas</a> e <a href="#nordenadas">Não Ordenadas</a></a></li>
+        <li><a href="#links">Links</a></li>
+    </ul>
+    <hr>
+    <h2 id="estrutura">Estrutura Básica</h2>
+    <h3>Estrutura em três partes</h3>
+    <p>O <strong>HTML</strong> é composto por três partes principais. A primeira, a tag <strong>&lt;html&gt;</strong>, indica ao navegador que tudo o que estiver dentro dela será interpretado como código <strong>HTML</strong>. Dentro dessa tag, temos a tag <strong>&lt;head&gt;</strong>, que contém informações que não aparecem diretamente para o usuário, como metadados e links para arquivos externos. Por fim, a tag <strong>&lt;body&gt;</strong> é responsável por carregar todo o conteúdo que será exibido na tela para o usuário.</p>
+    <p>Dentro da estrutura <strong>&lt;head&gt;</strong>, temos a tag <strong>&lt;title&gt;</strong>, que contém o título principal da página. Por exemplo: <strong>&lt;title&gt;</strong>Meu primeiro HTML<strong>&lt;/title&gt;</strong>. Já na estrutura <strong>&lt;body&gt;</strong> podem ser colocadas diversas tags que correspondem a conteúdos visíveis e que serão exibidos ao usuário.</p>
+    <p>Vale ressaltar que, caso você utilize o VS Code para escrever seu código, ele possui por padrão o recurso Emmet Abbreviations, que gera automaticamente a estrutura básica do HTML ao digitar o ponto de exclamação (!).</p>
+    <hr>
+    <h2 id="tags">O Que São As Tags</h2>
+    <p>Anteriormente, citamos algumas tags como &lt;title&gt;, &lt;head&gt;, &lt;body&gt; e &lt;html&gt;. No entanto, existem muitas outras tags no HTML, e cada uma tem uma função específica dentro da estrutura da página.</p>
+    <h3>Lista de Tags:</h3>
+    <p><ul>
+        <li>
+            <p><strong>&lt;html&gt;</strong>: Indica o início e o fim de um documento HTML.</p>
+        </li>
+        <li>
+            <p><strong>&lt;h1&gt;</strong> a <strong>&lt;h6&gt;</strong>: Cabeçalhos/títulos, do maior (h1) ao menor (h6).</p>
+        </li>
+        <li>
+            <p><strong>&lt;p&gt;</strong>: Parágrafo de texto.</p>
+        </li>
+        <li>
+            <p><strong>&lt;a&gt;</strong>: Cria um link clicável.</p>
+        </li>
+        <li>
+            <p><strong>&lt;img&gt;</strong>: Exibe uma imagem.</p>
+        </li>
+        <li>
+            <p><strong>&lt;ul&gt;</strong>: Lista não ordenada (com marcadores).</p>
+        </li>
+        <li>
+            <p><strong>&lt;ol&gt;</strong>: Lista ordenada (com números).</p>
+        </li>
+        <li>
+            <p><strong>&lt;li&gt;</strong>: Item de uma lista (ul ou ol).</p>
+        </li>
+        <li>
+            <p><strong>&lt;div&gt;</strong>: Bloco genérico para agrupar conteúdo.</p>
+        </li>
+        <li>
+            <p><strong>&lt;span&gt;</strong>: Container inline para estilizar parte de um texto.</p>
+        </li>
+        <li>
+            <p><strong>&lt;br&gt;</strong>: Quebra de linha.</p>
+        </li>
+        <li>
+            <p><strong>&lt;strong&gt;</strong>: Texto em destaque (forte, geralmente em negrito).</p>
+        </li>
+        <li>
+            <p><strong>&lt;font&gt;</strong>: <font color="red" size="4" face="Arial">Define a fonte do texto</font> (cor, tamanho e estilo). </p>
+        </li>
+        <li>
+            <p><strong>&lt;del&gt;</strong>: <del>Indica texto deletado ou riscado</del>, geralmente mostrando algo que foi removido.</p>
+        </li>
+        <li>
+            <p><strong>&lt;abbr&gt;</strong>: Define uma abreviação ou sigla, podendo incluir o atributo title para mostrar o significado completo ao passar o mouse.</p>
+            <p>O HyperText Markup Language (<abbr title="HyperText Markup Language">HTML</abbr>) é a linguagem de marcação da web.</p>
+        </li>
+    </ul>
+    <hr>
+    <h2 id="atributos">Atributos das Tags</h2>
+    <p>No HTML, atributos são palavras especiais que são usadas dentro da tag de abertura para modificar o comportamento ou fornecer informações adicionais sobre um elemento. Eles são como especificações que dizem à tag como agir ou o que exibir. </p>
+    <ul>
+        <li>
+            <p><strong>&lt;id&gt;</strong>: Identificador único de um elemento.</p>
+        </li>
+        <li>
+            <p><strong>&lt;class&gt;</strong>: Classe do elemento, usada para CSS e JavaScript.</p>
+        </li>
+        <li>
+            <p><strong>&lt;src&gt;</strong>: Define a URL de um recurso externo (imagem, script, etc.).</p>
+        </li>
+        <li>
+            <p><strong>&lt;href&gt;</strong>: Define o link de destino de uma âncora (&lt;a&gt;).</p>
+        </li>
+        <li>
+            <p><strong>&lt;alt&gt;</strong>: Texto alternativo para imagens, usado em acessibilidade.</p>
+        </li>
+        <li>
+            <p><strong>&lt;title&gt;</strong>: Texto exibido ao passar o mouse sobre o elemento.</p>
+        </li>
+        <li>
+            <p><strong>&lt;style&gt;</strong>: Permite aplicar CSS diretamente ao elemento.</p>
+        </li>
+        <li>
+            <p><strong>&lt;target&gt;</strong>: Define onde abrir um link (_blank, _self).</p>
+        </li>
+        <li>
+            <p><strong>&lt;disabled&gt;</strong>: Desativa inputs ou botões.</p>
+        </li>
+        <li>
+            <p><strong>&lt;checked&gt;</strong>: Define se um input do tipo checkbox ou radio está marcado.</p>
+        </li>
+        <li>
+            <p><strong>&lt;placeholder&gt;</strong>: Texto exibido em campos de formulário antes do usuário digitar.</p>
+        </li>
+        <li>
+            <p><strong>&lt;value&gt;</strong>: Valor de um input ou botão.</p>
+        </li>
+        <li>
+            <p><strong>&lt;name&gt;</strong>: Nome do elemento, usado em formulários.</p>
+        </li>
+        <li>
+            <p><strong>&lt;for&gt;</strong>: Associa um &lt;label&gt; a um input específico.</p>
+        </li>
+        <li>
+            <p><strong>&lt;lang&gt;</strong>: Define o idioma do conteúdo do elemento.</p>
+        </li>
+        <li>
+            <p><strong>&lt;type&gt;</strong>: Tipo de input ou botão (text, password, submit, etc...).</p>
+        </li>
+    </ul>
+    <hr>
+    <h2 id="texto">Textos</h2>
+    <p>Existem tags específicas para trabalhar apenas com textos, especialmente relacionadas à tipografia. Como mencionado anteriormente, algumas delas já foram citadas na lista de tags. Aqui estão mais algumas, voltadas especificamente para formatação tipográfica: </p>
+    <ul>
+        <li>
+            <p><strong>&lt;em&gt;</strong>: <em>Dá ênfase suave</em> (geralmente itálico).</p>
+        </li>
+        <li>
+            <p><strong>&lt;b&gt;</strong>: <b>Deixa o texto em negrito</b> (sem indicar importância semântica).</p>
+        </li>
+        <li>
+            <p><strong>&lt;i&gt;</strong>: <i>Deixa o texto em itálico</i> (sem indicar importância semântica).</p>
+        </li>
+        <li>
+            <p><strong>&lt;u&gt;</strong>: <u>Sublinha o texto.</u></p>
+        </li>
+        <li>
+            <p><strong>&lt;mark&gt;</strong>: Destaca o texto com marcação de cor <mark>(como um marca-texto)</mark>.</p>
+        </li>
+        <li>
+            <p><strong>&lt;small&gt;</strong>: <small>Mostra o texto em tamanho menor.</small></p>
+        </li>
+        <li>
+            <p><strong>&lt;sup&gt;</strong>: Texto sobrescrito (ex.: 2&lt;sup&gt;³&lt;/sup&gt; = 2<sup>3</sup>).</p>
+        </li>
+        <li>
+            <p><strong>&lt;sub&gt;</strong>: Texto subscrito (ex.: H&lt;sub&gt;2&lt;/sub&gt;O = H<sub>2</sub>O).</p>
+        </li>
+        <li>
+            <p><strong>&lt;del&gt;</strong>: Mostra texto riscado (ex.: &lt;del&gt;antigo&lt;/del&gt;).</p>
+        </li>
+        <li>
+            <p><strong>&lt;ins&gt;</strong>: <ins>Mostra texto inserido</ins>, normalmente sublinhado.</p>
+        </li>
+        <li>
+            <p><strong>&lt;blockquote&gt;</strong>: <blockquote>Citação em bloco.</blockquote></p>
+        </li>
+        <li>
+            <p><strong>&lt;q&gt;</strong>: <q>Citação curta dentro de uma linha.</q></p>
+        </li>
+        <li>
+            <p><strong>&lt;code&gt;</strong>: <code>Texto formatado como código.</code></p>
+        </li>
+        <li>
+            <p><strong>&lt;pre&gt;</strong>: Mantém espaços e quebras de linha exatamente como digitado.</p>
+        </li>
+    </ul>
+    <hr>
+    <h2 id="listas">Listas</h2>
+    <p>No HTML, existem dois tipos principais de listas: ordenadas e não ordenadas. Por padrão, elas seguem a formatação do HTML, mas é possível alterar seu estilo usando CSS.</p>
+    <h3 id="ordenadas">Ordenadas</h3>
+    <p>A lista ordenada é criada com a tag &lt;ol&gt;. Por padrão, seus itens são numerados, mas é possível alterar o estilo da numeração. Tudo que for colocado dentro dessa lista seguirá uma ordem definida, representando uma hierarquia entre os elementos. </p>
+    <h4>Exemplo: </h4>
+    <img src="https://miro.medium.com/v2/resize:fit:720/format:webp/1*_XbLuZ2mGoQnDX77v5KXAQ.png" alt="Imagem código" width="250px" height="250px">
+    <p>O código acima ficará assim em uma página web:</p>
+    <ol>
+        <li>Primeiro item</li>
+        <li>Segundo item</li>
+        <li>Terceiro item</li>
+    </ol>
+
+    <h3 id="nodernadas">Não Ordenadas</h3>
+    <p>A lista não ordenada é criada com a tag &lt;ul&gt;. Por padrão, são marcadores, mas é possível alterar o estilo dos marcadores. Comumente utilizado para sumários ou menus. </p>
+    <h4>Exemplo: </h4>
+    <img src="https://miro.medium.com/v2/resize:fit:640/format:webp/1*E15ABqvEVhcC8hGSeM74pA.png" alt="Imagem código" width="250px" height="250px">
+    <p>O código acima ficará assim em uma página web:</p>
+    <ul>
+        <li>Angular</li>
+        <li>React</li>
+        <li>Vue.js</li>
+    </ul>
+    <hr>
+    <h2 id="links">Links</h2>
+    <p>Os links são utilizados pela tag &lt;a&gt; (Âncora). A navegação pelos sites que visitamos é feita por meio dessas âncoras, que, ao serem clicadas, levam você a outro site ou a uma parte específica da mesma página.</p>
+    <p>Vale ressaltar que, para que o link seja aberto em outra página, é preciso usar o atributo &lt;target=""&gt; da tag &lt;a&gt;.As opções mais comuns são (_blank), que abre o link em uma nova aba, e (_self), que abre o link na mesma página.</p>
+    <h4>Exemplo com o site da DIO utilizando (_blank)</h4>
+    <a href="https://www.dio.me/" target="_blank">DIO.me</a>
+    <h4>Exemplo com outra página (_self)</h4>
+    <a href="teste.html" target="_self">Aperte Aqui</a>
+    <hr>
+
+</body>
+</html>
